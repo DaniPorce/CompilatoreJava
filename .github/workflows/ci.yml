@@ -14,4 +14,4 @@ jobs:
       - name: Compile Java sources
         run: |
           mkdir -p out
-          find . -name *.java -print0 | xargs -0 javac -d out
+          find . -name '*.java' -print0 | xargs -0 javac -encoding ISO-8859-1 -d out
